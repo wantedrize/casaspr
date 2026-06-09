@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://wantedrize.github.io/casaspr/sitemap.xml

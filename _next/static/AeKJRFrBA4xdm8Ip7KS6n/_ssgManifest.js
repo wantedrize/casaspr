@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcasa\u002F[id]","\u002Fcasas-en\u002F[muni]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
